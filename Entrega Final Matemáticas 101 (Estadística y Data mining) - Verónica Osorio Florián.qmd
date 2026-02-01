@@ -89,6 +89,7 @@ Hay muchos NAs, vamos a intentar crear un modelo que nos prediga cuantos son los
 6.  Pinta el histograma de los metros cuadrados y ver si tenemos que filtrar algún elemento más
 
 ```{r}
+library(dplyr)
 library(ggplot2)
 
 #hist(df_madrid$Square.Meters, 50, xlab="Tamaño apartamento", ylab = "Frecuencia")
@@ -156,6 +157,8 @@ ggplot(df_madrid_filtered, aes(y=Square.Meters, fill=Neighbourhood, x=Neighbourh
 ------------------------------------------------------------------------
 
 11. Vamos a agrupar los barrios por metros cuadrados. Podemos usar una matriz de similaridad de Tukey. Muestra como de similares o diferentes son los barrios si nos fijámos únicamente en los metros cuadrados de los pisos. ¿Como se diferencia la media del Barrio A al Barrio B? (Es decir, cual sería el pvalor suponiendo una H0 en la que las medias son iguales)
+
+ssh-keygen -t ed25519 -C "vosoflor\@GitHub"
 
 ------------------------------------------------------------------------
 
